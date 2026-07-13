@@ -9,6 +9,8 @@
 .env
 .env.*
 !.env.example
+.env.local
+.env.*.local
 
 # Logs
 *.log
@@ -19,3 +21,8 @@ npm-debug.log*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Firebase credentials
+firebase-admin*.json
+*-firebase-admin.json
+secrets/*.json
